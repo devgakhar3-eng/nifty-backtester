@@ -1,0 +1,7 @@
+,CAGR %,Volatility %,Sharpe,Max drawdown %,Calmar,Rs 1 lakh becomes
+Buy and hold,10.97,22.38,0.39,-59.86,0.18,2556255.0
+"Book, buy back next open",1.75,19.92,-0.03,-71.33,0.02,171862.32
+"Book, buy back same close",5.01,20.01,0.13,-70.52,0.07,457757.57
+"Book, next open, zero cost",4.25,20.05,0.09,-68.76,0.06,365359.67
+"Book, same close, zero cost",7.62,20.25,0.25,-67.88,0.11,983906.66
+"Intraday only, zero cost",-10.42,18.92,-0.73,-97.11,-0.11,3250.67

@@ -1,0 +1,5 @@
+,CAGR %,Volatility %,Sharpe,Max drawdown %,Calmar,Rs 1 lakh becomes
+Buy and hold,10.97,22.38,0.39,-59.86,0.18,2556255.0
+Hold + ATM put,5.28,12.58,0.13,-49.9,0.11,496771.76
+Book at +2%,1.75,19.92,-0.03,-71.33,0.02,171862.32
+Trend filter,8.61,16.1,0.33,-42.08,0.2,1307047.84
